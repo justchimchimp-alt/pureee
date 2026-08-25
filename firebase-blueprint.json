@@ -1,0 +1,29 @@
+{
+  "entities": {
+    "UserProfile": {
+      "collection": "users",
+      "fields": {
+        "email": { "type": "string", "description": "User Gmail address" },
+        "displayName": { "type": "string", "description": "User full name" },
+        "photoURL": { "type": "string", "description": "Profile picture URL" },
+        "role": { "type": "string", "description": "User role e.g. admin, accountant, staff" },
+        "updatedAt": { "type": "string", "description": "Last updated timestamp" }
+      }
+    },
+    "Transaction": {
+      "collection": "transactions",
+      "fields": {
+        "type": { "type": "string", "description": "'income' or 'expense'" },
+        "amount": { "type": "number", "description": "Transaction amount in THB" },
+        "category": { "type": "string", "description": "Category key e.g. chicken, wholesale, transport" },
+        "categoryLabel": { "type": "string", "description": "Category display name in Thai" },
+        "title": { "type": "string", "description": "Title or vendor/customer note" },
+        "note": { "type": "string", "description": "Additional notes" },
+        "date": { "type": "string", "description": "YYYY-MM-DD" },
+        "time": { "type": "string", "description": "HH:mm" },
+        "createdAt": { "type": "string", "description": "ISO string" },
+        "createdBy": { "type": "string", "description": "User email or UID" }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Lucky Chicken Accounting",
+  "description": "ระบบจัดการบัญชีรายรับ-รายจ่าย บริษัท ไก่นำโชค จำกัด เชื่อมต่อ Firebase และ Google Sign-In",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

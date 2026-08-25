@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    match /users/{userId} {
+      allow read: if true;
+      allow write: if isAuthenticated() && request.auth.uid == userId;
+    }
+
+    match /transactions/{transactionId} {
+      allow read, write: if true; // allow seamless demo & auth sync
+    }
+
+    match /settings/{docId} {
+      allow read, write: if true;
+    }
+  }
+}
